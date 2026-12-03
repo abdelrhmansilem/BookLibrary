@@ -115,6 +115,7 @@ const en = {
     lead: "Team Lead",
     member: "Member",
     teamMembers: {
+      lead: "Abdelrhman Silem",
       nancyHany: "Nancy Hany Zaki",
       fatimaSaeed: "Fatima Saeed Ali",
       abdelrhmanAbdo: "Abdelrhman Abdo Abdelrhman Abdo",

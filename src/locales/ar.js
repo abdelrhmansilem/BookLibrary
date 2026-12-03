@@ -115,6 +115,7 @@ const ar = {
     lead: "قائد الفريق",
     member: "عضو",
     teamMembers: {
+      lead: "عبدالرحمن سليم",
       nancyHany: "نانسي هاني ذكي",
       fatimaSaeed: "فاطمة سعيد علي",
       abdelrhmanAbdo: "عبدالرحمن عبدة عبدالرحمن عبدة",

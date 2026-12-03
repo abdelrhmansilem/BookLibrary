@@ -11,7 +11,7 @@ const STACK = [
 ];
 
 const TEAM = [
-  { role: "about.lead", name: "Abdelrhman Silem" },
+  { role: "about.lead", nameKey: "about.teamMembers.lead" },
   { role: "about.member", nameKey: "about.teamMembers.nancyHany" },
   { role: "about.member", nameKey: "about.teamMembers.fatimaSaeed" },
   { role: "about.member", nameKey: "about.teamMembers.abdelrhmanAbdo" },

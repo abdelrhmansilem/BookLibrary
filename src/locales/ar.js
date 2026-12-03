@@ -114,6 +114,13 @@ const ar = {
     teamName: "الاسم",
     lead: "قائد الفريق",
     member: "عضو",
+    teamMembers: {
+      nancyHany: "نانسي هاني ذكي",
+      fatimaSaeed: "فاطمة سعيد علي",
+      abdelrhmanAbdo: "عبدالرحمن عبدة عبدالرحمن عبدة",
+      abdelrhmanSalheen: "عبدالرحمن عبدة أحمد صالحين",
+      ahmedTamimi: "احمد هاني احمد التميمي",
+    },
     dataTitle: "مصدر البيانات",
     dataText:
       "جميع بيانات الكتب والأغلفة مصدرها Open Library، إحدى مبادرات Internet Archive، عبر واجهة برمجية عامة مجانية.",

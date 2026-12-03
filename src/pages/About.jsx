@@ -12,9 +12,11 @@ const STACK = [
 
 const TEAM = [
   { role: "about.lead", name: "Abdelrhman Silem" },
-  { role: "about.member", name: "TBD" },
-  { role: "about.member", name: "TBD" },
-  { role: "about.member", name: "TBD" },
+  { role: "about.member", nameKey: "about.teamMembers.nancyHany" },
+  { role: "about.member", nameKey: "about.teamMembers.fatimaSaeed" },
+  { role: "about.member", nameKey: "about.teamMembers.abdelrhmanAbdo" },
+  { role: "about.member", nameKey: "about.teamMembers.abdelrhmanSalheen" },
+  { role: "about.member", nameKey: "about.teamMembers.ahmedTamimi" },
 ];
 
 export default function About() {
@@ -57,7 +59,7 @@ export default function About() {
             <tbody>
               {TEAM.map((member, index) => (
                 <tr key={`${member.role}-${index}`}>
-                  <td>{member.name}</td>
+                  <td>{member.nameKey ? t(member.nameKey) : member.name}</td>
                   <td>{t(member.role)}</td>
                 </tr>
               ))}

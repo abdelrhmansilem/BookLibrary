@@ -114,6 +114,13 @@ const en = {
     teamName: "Name",
     lead: "Team Lead",
     member: "Member",
+    teamMembers: {
+      nancyHany: "Nancy Hany Zaki",
+      fatimaSaeed: "Fatima Saeed Ali",
+      abdelrhmanAbdo: "Abdelrhman Abdo Abdelrhman Abdo",
+      abdelrhmanSalheen: "Abdelrhman Abdo Ahmed Salheen",
+      ahmedTamimi: "Ahmed Hany Ahmed Al-Tamimi",
+    },
     dataTitle: "Data source",
     dataText:
       "All book data and covers come from Open Library, an initiative of the Internet Archive, through a free public API.",

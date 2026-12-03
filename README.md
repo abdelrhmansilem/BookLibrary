@@ -139,9 +139,10 @@ produces a new production deployment.
 | Role | Name |
 |---|---|
 | Team Lead / Architecture / Docs | Abdelrhman Silem |
-| Member | _TBD_ |
-| Member | _TBD_ |
-| Member | _TBD_ |
+| Member | Nancy Hany Zaki |
+| Member | Fatima Saeed Ali |
+| Member | Abdelrhman Abdo Abdelrhman Abdo |
+| Member | Abdelrhman Abdo Ahmed Salheen |
 
 ---
 

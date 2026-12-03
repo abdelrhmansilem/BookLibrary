@@ -120,7 +120,6 @@ const en = {
       fatimaSaeed: "Fatima Saeed Ali",
       abdelrhmanAbdo: "Abdelrhman Abdo Abdelrhman Abdo",
       abdelrhmanSalheen: "Abdelrhman Abdo Ahmed Salheen",
-      ahmedTamimi: "Ahmed Hany Ahmed Al-Tamimi",
     },
     dataTitle: "Data source",
     dataText:

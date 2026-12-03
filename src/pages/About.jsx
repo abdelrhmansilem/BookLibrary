@@ -16,7 +16,6 @@ const TEAM = [
   { role: "about.member", nameKey: "about.teamMembers.fatimaSaeed" },
   { role: "about.member", nameKey: "about.teamMembers.abdelrhmanAbdo" },
   { role: "about.member", nameKey: "about.teamMembers.abdelrhmanSalheen" },
-  { role: "about.member", nameKey: "about.teamMembers.ahmedTamimi" },
 ];
 
 export default function About() {

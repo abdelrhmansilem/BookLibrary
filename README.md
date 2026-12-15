@@ -152,5 +152,6 @@ Book data and covers are provided by [Open Library](https://openlibrary.org), an
 Internet Archive. BookLibrary stores no book content of its own.
 
 ## License
+https://us05web.zoom.us/j/86424254189?pwd=VKAXXzvTRh99C2Y7ZgT1z64x2AW9xk.1
 
 MIT — see [LICENSE](LICENSE).
